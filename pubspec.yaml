@@ -1,0 +1,37 @@
+name: aquafeed
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ✅ Firebase Core (must be initialized before using any Firebase service)
+  firebase_core: ^2.32.0
+
+  # ✅ Firestore Database for saving pond data
+  cloud_firestore: ^4.17.5
+
+  # ✅ Local notifications for feed time reminders
+  flutter_local_notifications: ^17.0.0
+
+  # ✅ Timezone support for scheduled notifications
+  timezone: ^0.9.4
+
+  # Optional: Firebase Authentication (for login/signup if needed later)
+  firebase_auth: ^4.16.0
+
+  # Optional UI helpers
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

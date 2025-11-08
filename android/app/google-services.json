@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644419024903",
+    "project_id": "aquafeed-8984d",
+    "storage_bucket": "aquafeed-8984d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644419024903:android:2530c227b59c969fdd12a2",
+        "android_client_info": {
+          "package_name": "com.example.aquafeed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo4m-TrA5-P09VWSHmyoAOCi6_tIZv7DU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
